@@ -1,0 +1,27 @@
+CADU IMPORTS — CÓDIGO COMPLETO DO SITE
+
+Contém o código atual do site, catálogo de produtos, páginas, carrinho,
+encaminhamento para WhatsApp, configurações e testes.
+As correções recentes nas fotos dos produtos estão incluídas.
+
+COMO EXECUTAR
+1. Instale Bun: https://bun.sh
+2. Extraia o ZIP e abra a pasta cadu-imports no terminal.
+3. Execute: bun install
+4. Execute: bun run dev
+5. Abra o endereço mostrado no terminal.
+
+COMANDOS
+bun run build — gerar a versão de produção.
+bun run test -- --maxWorkers=2 — executar os testes.
+
+IMAGENS
+A logo e a foto original da loja estão em public/imagens. Nesta cópia,
+as referências foram ajustadas para usar esses arquivos locais.
+As fotos dos produtos e as fontes continuam usando os endereços externos
+presentes no código; precisam de internet e da disponibilidade desses serviços.
+
+OBSERVAÇÕES
+As dependências são instaladas com bun install e não estão incluídas.
+Não inclui histórico Git, credenciais, cache ou arquivos de compilação.
+A execução desta cópia fora do Lovable não foi testada.
